@@ -1,0 +1,17 @@
+javascript
+// ==UserScript==
+// @name         Mero Tools Loader
+// @namespace    http://tampermonkey.net/
+// @version      1
+// @description  Loads Mero Tools via @require
+// @author       meroayman
+// @match        *://discord.com/*
+// @run-at       document-idle
+// @grant        none
+// @require      https://raw.githubusercontent.com/midoandmido826-cyber/mero-tool/refs/heads/main/script.js
+// ==/UserScript==
+
+(function() {
+    'use strict';
+    console.log('Mero Tools loaded via @require!');
+})();
